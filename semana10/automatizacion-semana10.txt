@@ -1,0 +1,10 @@
+Diseño de la Automatización con n8n y Telegram
+
+Evento que activa el flujo:
+Un vecino llena el formulario web reportando una luminaria rota o un problema en la vía del barrio.
+
+Mensaje que se enviaría a Telegram:
+"⚠️ ¡Hola equipo de veeduría! Se acaba de registrar un nuevo reporte comunitario en el sistema. Por favor, revisen el panel de control para organizar el seguimiento."
+
+Información que NO debe enviarse por seguridad:
+Para cuidar la privacidad de los vecinos, por Telegram nunca se enviarán nombres completos, números de cédula, números de teléfono privados, ni la dirección exacta de sus casas. Solo se avisa que hay un nuevo caso para revisar en la base de datos segura.

@@ -1,0 +1,11 @@
+Backlog de Solución Comunitaria
+
+[Alta Prioridad]
+1. Como vecino del barrio, quiero reportar un daño en la vía o una luminaria rota desde mi celular para que todos los líderes de la junta se enteren al instante.
+2. Como coordinador del comité de veeduría, quiero recibir una alerta rápida en Telegram cuando alguien suba un reporte para ir a revisar el caso sin perder tiempo.
+
+[Media Prioridad]
+3. Como habitante de la comunidad, quiero ver una lista de las alertas que ya hicieron mis vecinos para saber si el daño que vi ya está reportado y evitar que repitamos la misma información.
+
+[Baja Prioridad]
+4. Como líder del grupo, quiero poder ordenar los reportes por 'urgentes' o 'en espera' para organizar las jornadas de trabajo comunitario los fines de semana.

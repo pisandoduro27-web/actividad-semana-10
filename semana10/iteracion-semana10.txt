@@ -1,0 +1,13 @@
+Planificación de la Iteración
+
+1. ¿Qué 2 tareas del backlog harías primero?
+Haría primero las tareas 1 y 2: El reporte del daño por parte del vecino desde su celular y la alerta automática en Telegram para el coordinador.
+
+2. ¿Por qué son las más importantes?
+Porque son el corazón de la comunicación en el barrio. Si el vecino no puede reportar el daño de forma sencilla, no tenemos información; y si al coordinador no le llega la alerta a Telegram, el reporte se queda guardado sin que nadie lo atienda. Al juntar ambas, creamos el puente rápido que la comunidad necesita desde el primer día.
+
+3. Definición de Terminado (DoD):
+Una tarea está lista y terminada cuando:
+- La función se probó en el computador y no genera errores al enviar los datos.
+- Se hizo una prueba manual simulando que un vecino real envía el reporte.
+- El archivo o código quedó guardado con un commit en Git y subido a GitHub.
